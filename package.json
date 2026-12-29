@@ -1,0 +1,42 @@
+{
+  "name": "@szhmi/skill-mcp-builder-spru",
+  "version": "0.1.0",
+  "description": "Generates a complete MIT skill package and a stdio JSON-RPC MCP server from a task description.",
+  "license": "MIT",
+  "type": "module",
+  "keywords": [
+    "mcp",
+    "generator",
+    "skill",
+    "scaffold",
+    "json-rpc",
+    "генератор",
+    "mcp",
+    "agent-skills",
+    "offline",
+    "russian"
+  ],
+  "author": "Spru <szhmi@pm.me>",
+  "homepage": "https://spru-skills-mcp.spru.run/mcp/skill-mcp-builder/mcp",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Stason1985/skill-mcp-builder.git"
+  },
+  "files": [
+    "skills/",
+    "README.md",
+    "README.en.md",
+    "LICENSE",
+    "INSTALL.md",
+    "server.json",
+    "examples/"
+  ],
+  "bin": {
+    "skill-mcp-builder-spru": "skills/skill-mcp-builder/scripts/skill_mcp_builder.py"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {},
+  "mcpName": "io.github.Stason1985/skill-mcp-builder"
+}

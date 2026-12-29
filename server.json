@@ -1,0 +1,31 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.Stason1985/skill-mcp-builder",
+  "description": "Generates a complete MIT skill package and a stdio JSON-RPC MCP server from a task description.",
+  "version": "0.1.0",
+  "websiteUrl": "https://spru-skills-mcp.spru.run/mcp/skill-mcp-builder/mcp",
+  "title": "Skill MCP Builder — skill and MCP server generator",
+  "repository": {
+    "url": "https://github.com/Stason1985/skill-mcp-builder",
+    "source": "github"
+  },
+  "packages": [
+    {
+      "registryType": "npm",
+      "registryBaseUrl": "https://registry.npmjs.org",
+      "identifier": "@szhmi/skill-mcp-builder-spru",
+      "version": "0.1.0",
+      "transport": {
+        "type": "stdio"
+      },
+      "runtimeHint": "npx",
+      "environmentVariables": []
+    }
+  ],
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://spru-skills-mcp.spru.run/mcp/skill-mcp-builder/mcp"
+    }
+  ]
+}
